@@ -1,0 +1,92 @@
+.section {
+  padding: 80px 0 20px;
+  scroll-margin-top: 65px;
+}
+
+.section h2 {
+  font-size: clamp(32px, 5vw, 58px);
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+  font-weight: 720;
+  margin: 0 0 28px;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 16px;
+}
+
+.skill {
+  padding: 30px;
+  min-height: 220px;
+}
+
+.skill svg {
+  color: var(--accent);
+  margin-bottom: 22px;
+}
+
+.skill h3,
+.job h3,
+.project h3,
+.education h3 {
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  margin: 0 0 8px;
+}
+
+.skill p,
+.project p,
+.education p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.tags {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.tags span {
+  font-size: 12px;
+  padding: 6px 10px;
+  background: var(--soft);
+  border-radius: 8px;
+  color: var(--ink);
+}
+
+.timeline {
+  border-top: 1px solid var(--line);
+}
+
+.job {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 24px;
+  padding: 30px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.period,
+.company {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.job ul {
+  list-style: disc;
+  padding-left: 20px;
+  color: var(--muted);
+  line-height: 1.7;
+  margin-top: 12px;
+}

@@ -1,0 +1,28 @@
+.education {
+  padding: 28px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding-top: 35px;
+  padding-bottom: 35px;
+  margin-top: 65px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+}
+
+.skip:focus {
+  left: 10px;
+  top: 10px;
+  z-index: 100;
+  background: var(--panel);
+  padding: 12px;
+}
