@@ -1,5 +1,4 @@
 import { motion, useReducedMotion } from 'framer-motion';
-
 export default function Section({ id, eyebrow, title, children }) {
   const reduced = useReducedMotion();
   return (

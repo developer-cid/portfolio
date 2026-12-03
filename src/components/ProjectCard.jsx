@@ -1,10 +1,8 @@
 import { ArrowRight, ChevronDown } from 'lucide-react';
-
 export default function ProjectCard({ project }) {
   return (
     <article className="project panel">
       <div className="project-art">
-        <span className="project-number">CASE / {project.id}</span>
         <div className="diagram">
           {project.flow.map((step, i) => (
             <div className="diagram-step" key={step}>
@@ -26,18 +24,14 @@ export default function ProjectCard({ project }) {
         </div>
         <details>
           <summary>
-            Read case study
+            View project details
             <ChevronDown size={18} />
           </summary>
           <div className="case-content">
             <h4>Problem</h4>
             <p>{project.problem}</p>
-            <h4>
-              {project.category.startsWith('Planned') ? 'Planned approach' : 'My contribution'}
-            </h4>
+            <h4>My contribution</h4>
             <p>{project.contribution}</p>
-            <h4>Outcome / status</h4>
-            <p>{project.outcome}</p>
           </div>
         </details>
       </div>

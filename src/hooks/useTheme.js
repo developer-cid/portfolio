@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-
 function getInitialTheme() {
   try {
     const savedTheme = localStorage.getItem('portfolio-theme');
@@ -10,7 +9,6 @@ function getInitialTheme() {
     return false;
   }
 }
-
 export default function useTheme() {
   const [dark, setDark] = useState(getInitialTheme);
   useEffect(() => {

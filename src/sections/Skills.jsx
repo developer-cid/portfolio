@@ -1,12 +1,10 @@
 import Section from '../components/Section';
 import { Code2, Server, Database, Wrench } from 'lucide-react';
 import { skills } from '../data/portfolio';
-
 const icons = { frontend: Code2, backend: Server, data: Database, tools: Wrench };
-
 export default function Skills() {
   return (
-    <Section id="skills" eyebrow="02 / Expertise" title="My technical toolkit.">
+    <Section id="skills" eyebrow="02 / Skills" title="Technical skills">
       <div className="skills-grid">
         {skills.map((skill) => {
           const Icon = icons[skill.icon];

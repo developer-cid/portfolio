@@ -3,16 +3,16 @@ import { projects } from '../data/portfolio';
 import ProjectCard from '../components/ProjectCard';
 export default function Projects() {
   return (
-    <Section id="projects" eyebrow="04 / Selected work" title="Problems worth solving.">
-      <p className="lead">
-        Selected engineering contributions and a planned learning project. Workflow diagrams are
-        illustrative; no confidential source code or customer data is included.
-      </p>
+    <Section id="projects" eyebrow="04 / Projects" title="Projects & contributions">
+      <p className="lead">Some of the features and projects I worked on at OnePropertee.</p>
       <div className="projects-grid">
         {projects.map((project) => (
           <ProjectCard key={project.id} project={project} />
         ))}
       </div>
+      <p className="project-note">
+        Workflow diagrams are illustrative. Project descriptions exclude confidential information.
+      </p>
     </Section>
   );
 }

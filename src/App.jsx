@@ -17,9 +17,7 @@ export default function App() {
       <a className="skip" href="#main">
         Skip to content
       </a>
-
       <Navbar dark={dark} setDark={setDark} />
-
       <main id="main">
         <Hero />
         <About />
@@ -29,7 +27,6 @@ export default function App() {
         <Education />
         <Contact />
       </main>
-
       <Footer />
     </>
   );

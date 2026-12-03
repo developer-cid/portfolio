@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Elcid Tesoro',
-  title: 'Full-Stack JavaScript Developer',
+  title: 'Full-Stack Developer',
   email: 'hiimcidz@gmail.com',
   location: 'Philippines',
   github: 'https://github.com/developer-cid',
@@ -8,31 +8,38 @@ export const profile = {
   photo: 'images/profile.png',
   resume: 'docs/Elcid_Tesoro_Resume.pdf',
   summary:
-    'I am a software developer with experience in building and maintaining web applications. I primarily work with JavaScript, React, Node.js, MeteorJS, and MongoDB, focusing on frontend development, backend services, and business applications.',
+    'I develop and maintain web applications, working across frontend, backend, and databases.',
 };
 export const skills = [
   {
     title: 'Frontend',
-    description: 'Interfaces that make complex workflows approachable.',
-    items: ['JavaScript (ES6+)', 'React', 'HTML', 'CSS'],
+    description: 'Web interfaces, forms, and application features.',
+    items: ['JavaScript (ES6+)', 'React', 'HTML', 'CSS', 'SCSS', 'Reactstrap'],
     icon: 'frontend',
   },
   {
     title: 'Backend',
-    description: 'Application logic and service integrations.',
+    description: 'Application logic, APIs, and service integrations.',
     items: ['Node.js', 'MeteorJS', 'REST APIs'],
     icon: 'backend',
   },
   {
-    title: 'Data',
+    title: 'Databases',
     description: 'Data modeling, reporting and application queries.',
-    items: ['MongoDB', 'MySQL', 'Aggregation pipelines'],
+    items: ['MongoDB', 'MySQL', 'Aggregation pipelines', 'Indexing', 'Query optimization'],
     icon: 'data',
   },
   {
-    title: 'Engineering practices',
-    description: 'Maintainable production software.',
-    items: ['Git', 'Debugging', 'Background jobs', 'API integration'],
+    title: 'Development tools & practices',
+    description: 'Tools and practices used in day-to-day development.',
+    items: [
+      'Git',
+      'Debugging',
+      'Background jobs',
+      'API integration',
+      'Refactoring',
+      'Data migrations',
+    ],
     icon: 'tools',
   },
 ];
@@ -42,9 +49,25 @@ export const experience = [
     role: 'Full-Stack JavaScript Developer',
     period: 'Jun 2019 – Present',
     notes: [
-      'Developed production property and lead-management features using React, MeteorJS, Node.js and MongoDB.',
-      'Implemented property visit scheduling, conflict detection, permissions, status transitions and notifications.',
-      'Refined aggregation queries, refactored application logic and supported API integrations and background processing.',
+      'Developed and maintained features for a real estate marketplace and CRM platform using JavaScript, React, MeteorJS, and MongoDB.',
+      'Implemented property visit scheduling, including conflict detection, agent matching and assignment, cancellation, user permissions, and automated notifications.',
+      'Developed lead management and referral workflows, including lead classification, partner endorsements, officer assignment, and sales pipeline automation.',
+      'Worked on home loan assessment, affordability calculations, bank applications, and document submission features.',
+      'Implemented property reservation reporting, commission calculations, and buyer incentive features.',
+      'Developed buyer dashboard features, property recommendations, lead matching, and customer engagement workflows.',
+      'Improved MongoDB queries, aggregation pipelines, database indexes, and background processing.',
+      'Maintained existing application features, resolved production issues, refactored code, and supported data migrations and third-party integrations.',
+    ],
+    technologies: [
+      'JavaScript',
+      'React',
+      'MeteorJS',
+      'MongoDB',
+      'Reactstrap',
+      'HTML',
+      'CSS',
+      'SCSS',
+      'Git',
     ],
   },
   {
@@ -53,7 +76,6 @@ export const experience = [
     period: 'Feb 2018 – Jun 2019',
     notes: [
       'Developed web applications and backend API services for processing and presenting data.',
-      'Worked on MySQL-backed application features.',
     ],
   },
   {
@@ -80,55 +102,68 @@ export const experience = [
 export const projects = [
   {
     id: '01',
-    title: 'Property visit scheduling',
-    category: 'Professional work',
-    subtitle: 'Turning complex scheduling rules into reliable workflows.',
+    title: 'Property Visit Management',
+    category: 'Professional project',
+    subtitle: 'Scheduling property visits between buyers, sellers, and agents.',
     stack: ['React', 'MeteorJS', 'MongoDB'],
-    flow: ['Visit request', 'Rules & permissions', 'Schedule status', 'Notifications'],
-    problem:
-      'Coordinate property visits while respecting availability, participant permissions and scheduling conflicts.',
+    flow: ['Visit request', 'Availability checks', 'Agent assignment', 'Notifications'],
+    problem: 'Coordinate visits and handle scheduling conflicts.',
     contribution:
-      'Implemented scheduling workflows, conflict detection, status transitions and user notifications.',
-    outcome:
-      'Delivered scheduling functionality within a production property platform. Quantitative results are not disclosed.',
+      'Implemented schedule validation, agent matching, permissions, acceptance, cancellation, and notifications.',
   },
   {
     id: '02',
-    title: 'Property & lead management',
-    category: 'Professional work',
-    subtitle: 'Supporting real-world property and lead-management operations.',
-    stack: ['React', 'Node.js', 'MeteorJS', 'MongoDB'],
-    flow: ['User interface', 'Business logic', 'Data queries', 'Workflow updates'],
-    problem: 'Support business workflows across property and lead-management features.',
+    title: 'Leads CRM & Workflow Automation',
+    category: 'Professional project',
+    subtitle: 'Managing buyer inquiries and sales pipeline activities.',
+    stack: ['React', 'MeteorJS', 'MongoDB'],
+    flow: ['Inquiry', 'Classification', 'Assignment', 'Pipeline updates'],
+    problem: 'Support lead qualification and assignment.',
     contribution:
-      'Developed full-stack features, refined aggregation queries, integrated APIs and debugged navigation and discussion behavior.',
-    outcome:
-      'Maintained and improved production application functionality and code maintainability.',
+      'Worked on lead classification, officer assignment, automated status updates, and database queries.',
   },
   {
     id: '03',
-    title: 'Data processing & reporting',
-    category: 'Professional work',
-    subtitle: 'Making application data useful to business users.',
-    stack: ['REST APIs', 'MySQL', 'Web applications'],
-    flow: ['Data input', 'Backend service', 'Database', 'Presentation'],
-    problem: 'Process, analyze and present application data.',
+    title: 'One Partnership & Referrals',
+    category: 'Professional project',
+    subtitle: 'Referral and endorsement workflows for real estate partners.',
+    stack: ['React', 'MeteorJS', 'MongoDB'],
+    flow: ['Referral', 'Eligibility', 'Partner response', 'Status update'],
+    problem: 'Coordinate referrals between sellers, brokers, and internal teams.',
     contribution:
-      'Developed backend API services and MySQL-backed web application features at W-Tech Solutions.',
-    outcome:
-      'Supported data processing and presentation features. No verified performance metrics are available.',
+      'Implemented endorsements, premium referral handling, acceptance and decline workflows, and managed broker handling.',
   },
   {
     id: '04',
-    title: 'Multi-branch hospital management',
-    category: 'Planned personal project',
-    subtitle: 'A learning project for multi-branch healthcare workflows.',
-    stack: ['React', 'Node.js', 'MongoDB', 'Flutter (planned)'],
-    flow: ['Patient', 'Appointment API', 'Availability', 'Branch'],
-    problem:
-      'Design a system for patient registration, doctor availability, appointments and billing.',
+    title: 'Home Loan Management',
+    category: 'Professional project',
+    subtitle: 'Loan assessment and bank application features.',
+    stack: ['React', 'MeteorJS', 'MongoDB'],
+    flow: ['Assessment', 'Application', 'Documents', 'Submission'],
+    problem: 'Support financing applications and document submission.',
     contribution:
-      'Planned scope includes role-based access, validation, transactions and double-booking prevention.',
-    outcome: 'Not yet implemented; listed as a learning roadmap, not completed work.',
+      'Worked on affordability calculations, loan assessment, bank applications, document uploads, and email integration.',
+  },
+  {
+    id: '05',
+    title: 'Reservation & Commission Management',
+    category: 'Professional project',
+    subtitle: 'Property transaction reporting and financial calculations.',
+    stack: ['React', 'MeteorJS', 'MongoDB'],
+    flow: ['Reservation', 'Calculation', 'Validation', 'Reporting'],
+    problem: 'Support reservation records and commission reporting.',
+    contribution:
+      'Implemented reservation reporting, commission calculations, and buyer incentive workflows.',
+  },
+  {
+    id: '06',
+    title: 'Buyer Dashboard & Property Matching',
+    category: 'Professional project',
+    subtitle: 'Property recommendations and buyer engagement features.',
+    stack: ['React', 'MeteorJS', 'MongoDB'],
+    flow: ['Buyer inquiry', 'Property matching', 'Recommendations', 'Notifications'],
+    problem: 'Help buyers discover relevant properties based on their inquiries and preferences.',
+    contribution:
+      'Worked on buyer dashboard features, property recommendations, lead matching, and notification workflows.',
   },
 ];

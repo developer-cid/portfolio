@@ -3,8 +3,8 @@ import { Mail, Github, Linkedin } from 'lucide-react';
 import { profile } from '../data/portfolio';
 export default function Contact() {
   return (
-    <Section id="contact" eyebrow="06 / Contact" title="Let's build something useful.">
-      <p className="lead">Open to full-stack JavaScript development opportunities.</p>
+    <Section id="contact" eyebrow="06 / Contact" title="Get in touch">
+      <p className="lead">I'm open to new opportunities and would be happy to connect.</p>
       <div className="actions">
         <a className="primary" href={`mailto:${profile.email}`}>
           <Mail size={18} /> Email me

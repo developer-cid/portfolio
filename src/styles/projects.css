@@ -89,3 +89,15 @@
 .case-content p {
   font-size: 14px;
 }
+
+.project-art {
+  min-height: 140px;
+}
+.project-note {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 24px;
+}
+.project details[open] summary svg {
+  transform: rotate(180deg);
+}
