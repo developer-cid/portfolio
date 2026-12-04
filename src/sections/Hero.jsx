@@ -1,4 +1,6 @@
-import { ArrowDownRight, ArrowUpRight, Download } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import PortfolioLink from '../components/PortfolioLink';
+import { ArrowDownRight, ArrowUpRight, FileText } from 'lucide-react';
 import { profile } from '../data/portfolio';
 import { asset } from '../utils/asset';
 import useTyping from '../hooks/useTyping';
@@ -27,17 +29,15 @@ export default function Hero() {
         </h1>
         <p className="intro">{profile.summary}</p>
         <div className="actions">
-          <a className="primary" href="#projects">
+          <PortfolioLink className="primary" section="projects">
             View projects <ArrowDownRight size={18} />
-          </a>
-          {profile.resume && (
-            <a className="secondary" href={asset(profile.resume)} download>
-              Download CV <Download size={18} />
-            </a>
-          )}
-          <a className="secondary" href="#contact">
+          </PortfolioLink>
+          <Link className="secondary" to="/resume">
+            View Résumé <FileText size={18} />
+          </Link>
+          <PortfolioLink className="secondary" section="contact">
             Contact me <ArrowUpRight size={18} />
-          </a>
+          </PortfolioLink>
         </div>
         <p className="availability">
           <span className="availability-dot" aria-hidden="true" />

@@ -6,9 +6,13 @@ export const profile = {
   github: 'https://github.com/developer-cid',
   linkedin: 'https://www.linkedin.com/in/dev-elcid-tesoro/',
   photo: 'images/profile.png',
-  resume: 'docs/Elcid_Tesoro_Resume.pdf',
   summary:
     'I develop and maintain web applications, working across frontend, backend, and databases.',
+  about: [
+    "I'm based in the Philippines, with a professional background in real estate, banking, insurance, and data processing applications.",
+    "At OnePropertee, I worked on property visit scheduling, CRM systems, referral management, home loan applications, and workflow automation. My responsibilities also included database optimization, troubleshooting, and maintaining existing application features.",
+    "I enjoy solving technical problems and learning new technologies."
+  ],
 };
 export const skills = [
   {
@@ -166,4 +170,18 @@ export const projects = [
     contribution:
       'Worked on buyer dashboard features, property recommendations, lead matching, and notification workflows.',
   },
+];
+
+export const education = {
+  degree: 'Bachelor of Science in Computer Engineering',
+  school: 'Universidad de Manila',
+  period: '2008–2014',
+};
+
+export const contactLinks = [
+  { label: profile.email, href: 'mailto:' + profile.email },
+  ...[profile.github, profile.linkedin].filter(Boolean).map((url) => ({
+    label: url.replace(/^https?:\/\//, '').replace(/\/$/, ''),
+    href: url,
+  })),
 ];

@@ -1,3 +1,4 @@
+import PortfolioLink from './PortfolioLink';
 import { profile } from '../data/portfolio';
 export default function Footer() {
   return (
@@ -5,7 +6,7 @@ export default function Footer() {
       <span>
         © {new Date().getFullYear()} {profile.name}
       </span>
-      <a href="#home">Back to top ↑</a>
+      <PortfolioLink section="home">Back to top ↑</PortfolioLink>
     </footer>
   );
 }

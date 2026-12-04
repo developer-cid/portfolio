@@ -1,17 +1,18 @@
+import PortfolioLink from './PortfolioLink';
 import { Sun, Moon } from 'lucide-react';
 export default function Navbar({ dark, setDark }) {
   return (
     <header>
       <nav className="nav">
-        <a className="brand" href="#home">
+        <PortfolioLink className="brand" section="home">
           ET
           <span>.</span>
-        </a>
+        </PortfolioLink>
         <div className="nav-links">
-          <a href="#skills">Skills</a>
-          <a href="#experience">Experience</a>
-          <a href="#projects">Work</a>
-          <a href="#contact">Contact</a>
+          <PortfolioLink section="skills">Skills</PortfolioLink>
+          <PortfolioLink section="experience">Experience</PortfolioLink>
+          <PortfolioLink section="projects">Work</PortfolioLink>
+          <PortfolioLink section="contact">Contact</PortfolioLink>
         </div>
         <button
           className="theme"

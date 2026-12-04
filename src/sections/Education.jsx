@@ -1,10 +1,11 @@
+import { education } from '../data/portfolio';
 import Section from '../components/Section';
 export default function Education() {
   return (
     <Section id="education" eyebrow="05 / Education" title="Education">
       <div className="panel education">
-        <h3>Bachelor of Science in Computer Engineering</h3>
-        <p>Universidad de Manila · 2008–2014</p>
+        <h3>{education.degree}</h3>
+        <p>{education.school} · {education.period}</p>
       </div>
     </Section>
   );
